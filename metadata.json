@@ -1,0 +1,7 @@
+{
+  "name": "Denver Powder Scout",
+  "description": "Real-time snow reports, lift ticket pricing, and traffic-aware travel times for ski resorts within 75 miles of Denver.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
